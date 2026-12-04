@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CleanSpot — Clean. Analyze. Repair.</title>
+<title>CleanSpot: Clean. Analyze. Repair.</title>
 <meta name="description" content="CleanSpot is a free, open-source all-in-one PC optimizer for Windows. Clean junk, see what's filling your drive, manage startup apps, repair system files and your network, and fully remove programs.">
 <link rel="icon" type="image/png" href="https://github.com/SPooT-q8/CleanSpot/raw/main/assets/logo.png">
-<meta property="og:title" content="CleanSpot — Clean. Analyze. Repair.">
-<meta property="og:description" content="Free all-in-one PC optimizer for Windows 10 / 11 — cleaning, disk analyzer, startup manager, system &amp; network repair.">
+<meta property="og:title" content="CleanSpot: Clean. Analyze. Repair.">
+<meta property="og:description" content="Free all-in-one PC optimizer for Windows 10 / 11: cleaning, disk analyzer, startup manager, system &amp; network repair.">
 <meta property="og:image" content="https://github.com/SPooT-q8/CleanSpot/raw/main/assets/cleanspot-dashboard.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,7 +26,7 @@
     --accent: #ff0055; /* Neon Pink/Red */
     --glow-cy: 0 0 15px rgba(0, 240, 255, 0.4);
     --glow-accent: 0 0 15px rgba(255, 0, 85, 0.4);
-    /* الزوايا الأربع مقصوصة — للصورة المتحركة ومعرض الصور */
+    /* الزوايا الأربع مقصوصة، للصورة المتحركة ومعرض الصور */
     --cut4: polygon(20px 0, calc(100% - 20px) 0, 100% 20px, 100% calc(100% - 20px), calc(100% - 20px) 100%, 20px 100%, 0 calc(100% - 20px), 0 20px);
   }
   
@@ -49,7 +49,7 @@
     position: fixed;
     top: 0; left: 0; width: 100vw; height: 100vh;
     z-index: -2;
-    /* Night city image (Unsplash) — hosted locally in assets/ */
+    /* Night city image (Unsplash), hosted locally in assets/ */
     background: url('assets/city-bg.jpg') center/cover no-repeat;
     opacity: 0.18; /* Transparency to keep it balanced */
   }
@@ -91,7 +91,7 @@
     cursor: pointer; transition: all 0.2s ease;
     clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
   }
-  /* [ألوان 5] التحميل أبيض، والتوهّج وردي — الزوايا المقصوصة تقص box-shadow فنستخدم drop-shadow */
+  /* [ألوان 5] التحميل أبيض، والتوهّج وردي، الزوايا المقصوصة تقص box-shadow فنستخدم drop-shadow */
   .pill.solid { background: #fff; color: #000; }
   .pill.solid:hover {
     background: #fff; transform: translateY(-2px);
@@ -116,8 +116,8 @@
     -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 40%, #000 30%, transparent 80%);
   }
   
-  /* clip-path يقص box-shadow — التوهّج صار على الغلاف بـ drop-shadow */
-  /* الشعار داخل أربع زوايا نيون — مثل منظار/شاشة */
+  /* clip-path يقص box-shadow، التوهّج صار على الغلاف بـ drop-shadow */
+  /* الشعار داخل أربع زوايا نيون، مثل منظار/شاشة */
   .logo {
     position: relative; width: 112px; height: 112px; margin: 0 auto 24px;
     display: flex; align-items: center; justify-content: center;
@@ -141,14 +141,14 @@
   }
   /* الاسم بحروفه الطبيعية CleanSpot بدل CLEANSPOT */
   .hero h1 { text-transform: none; }
-  /* نقطة مربعة كبيرة بلون النيون — مرسومة بالـ CSS عشان نتحكم بحجمها */
+  /* نقطة مربعة كبيرة بلون النيون، مرسومة بالـ CSS عشان نتحكم بحجمها */
   h1 .dot {
     display: inline-block; width: 0.2em; height: 0.2em; margin-left: 0.06em;
     background: var(--accent); vertical-align: baseline;
     box-shadow: 0 0 14px rgba(255, 0, 85, 0.75), 0 0 4px rgba(255, 0, 85, 0.9);
   }
   
-  /* شارة الإصدار — بطاقة مقسومة: وردي (جديد + الرقم) | داكن (النظام + السعر) */
+  /* شارة الإصدار: بطاقة مقسومة: وردي (جديد + الرقم) | داكن (النظام + السعر) */
   .ver {
     display: inline-flex; align-items: stretch; margin-top: 22px;
     font-size: 0.85rem; letter-spacing: 1px;
@@ -237,7 +237,7 @@
   .verified:hover { border-color: #00ff66; box-shadow: 0 0 15px rgba(0,255,102,0.2); }
   .verified .look { color: var(--ink); font-size: 0.8rem; font-family: 'Inter', sans-serif; text-transform: none; }
 
-  /* زر التبرع — نفس شكل شارة الإصدار: وردي (SUPPORT) | داكن (PayPal) */
+  /* زر التبرع: نفس شكل شارة الإصدار: وردي (SUPPORT) | داكن (PayPal) */
   .donate-row { margin-top: 16px; }
   .donate {
     display: inline-flex; align-items: stretch;
@@ -342,12 +342,12 @@
     <div class="logo"><i></i><i></i><i></i><i></i><img src="https://github.com/SPooT-q8/CleanSpot/raw/main/assets/logo.png" alt="CleanSpot logo"></div>
     <h1>CleanSpot<span class="dot" aria-hidden="true"></span></h1>
     <div class="ver mono"><span class="l">NEW · v2.7.1</span><span class="r">Windows 10 / 11 · Free</span></div>
-    <p class="tag">Clean the junk. See what's filling your drive. Repair Windows and your network. Remove programs to the last file — one app.</p>
+    <p class="tag">Clean the junk. See what's filling your drive. Repair Windows and your network. Remove programs to the last file. One app.</p>
     <div class="cta">
       <a class="pill solid" href="https://github.com/SPooT-q8/CleanSpot/releases/download/v2.7.1/CleanSpot_Setup_v2.7.1.exe">↓ INITIALIZE DOWNLOAD</a>
       <a class="pill ghost" href="https://github.com/SPooT-q8/CleanSpot/releases/tag/v2.7.1">WHAT'S NEW</a>
     </div>
-    <button class="verified" id="proofBtn">✓ System Cleared By Microsoft <span class="look">— view logs</span></button>
+    <button class="verified" id="proofBtn">✓ System Cleared By Microsoft <span class="look">(view logs)</span></button>
     <div class="donate-row">
       <a class="donate" href="https://www.paypal.com/ncp/payment/RZPR585EB3T38" target="_blank" rel="noopener noreferrer"
          aria-label="Support CleanSpot via PayPal (opens in a new tab)">
@@ -384,12 +384,12 @@
 
 <div class="shotwrap">
   <div class="shot" id="gallery">
-    <img class="on" src="assets/cleanspot-dashboard.png" alt="Dashboard — cleaning targets and live hardware">
-    <img src="assets/cleanspot-startup.png" alt="Startup Manager — everything that starts with Windows">
-    <img src="assets/cleanspot-uninstaller.png" alt="Uninstaller — full removal including leftovers">
-    <img src="assets/cleanspot-repair.png" alt="System Repair — SFC, DISM and network repair">
-    <img src="assets/cleanspot-disk-analyzer.png" alt="Disk Analyzer — treemap, duplicates and big files">
-    <img src="assets/cleanspot-pc-specs.png" alt="PC Specs — full hardware report and Restart to BIOS">
+    <img class="on" src="assets/cleanspot-dashboard.png" alt="Dashboard: cleaning targets and live hardware">
+    <img src="assets/cleanspot-startup.png" alt="Startup Manager: everything that starts with Windows">
+    <img src="assets/cleanspot-uninstaller.png" alt="Uninstaller: full removal including leftovers">
+    <img src="assets/cleanspot-repair.png" alt="System Repair: SFC, DISM and network repair">
+    <img src="assets/cleanspot-disk-analyzer.png" alt="Disk Analyzer: treemap, duplicates and big files">
+    <img src="assets/cleanspot-pc-specs.png" alt="PC Specs: full hardware report and Restart to BIOS">
     <button class="arrow prev" id="prev" aria-label="Previous screenshot">‹</button>
     <button class="arrow next" id="next" aria-label="Next screenshot">›</button>
   </div>
@@ -402,7 +402,7 @@
     <div class="fcard">
       <div class="ix">MODULE_01</div>
       <h3>Disk Analyzer</h3>
-      <p>A treemap of every folder, a SHA-256 duplicate finder, and big files — system files are never offered for deletion.</p>
+      <p>A treemap of every folder, a SHA-256 duplicate finder, and big files. System files are never offered for deletion.</p>
     </div>
     <div class="fcard">
       <div class="ix">MODULE_02</div>
@@ -412,7 +412,7 @@
     <div class="fcard">
       <div class="ix">MODULE_03</div>
       <h3>Deep Uninstall</h3>
-      <p>Removes files, AppData, registry keys, services — waits for Steam &amp; Epic.</p>
+      <p>Removes files, AppData, registry keys, services. Waits for Steam &amp; Epic.</p>
     </div>
     <div class="fcard">
       <div class="ix">MODULE_04</div>
@@ -422,17 +422,17 @@
     <div class="fcard">
       <div class="ix">MODULE_05</div>
       <h3>Network Repair</h3>
-      <p>Quick fix or a full network reset when the internet misbehaves — one click.</p>
+      <p>Quick fix or a full network reset when the internet misbehaves. One click.</p>
     </div>
     <div class="fcard">
       <div class="ix">MODULE_06</div>
       <h3>PC Specs</h3>
-      <p>Every component at a glance, one-click copy, a full report — and restart straight into your BIOS.</p>
+      <p>Every component at a glance, one-click copy, a full report, and restart straight into your BIOS.</p>
     </div>
     <div class="fcard">
       <div class="ix">MODULE_07</div>
       <h3>Live Monitor</h3>
-      <p>Real-time CPU, GPU, RAM and disk — clock speeds, NVIDIA GPU temperature and a tray alert.</p>
+      <p>Real-time CPU, GPU, RAM and disk: clock speeds, NVIDIA GPU temperature and a tray alert.</p>
     </div>
     <div class="fcard">
       <div class="ix">MODULE_08</div>
@@ -445,7 +445,7 @@
 <div class="band">
   <div class="band-in">
     <h2>MAXIMUM PERFORMANCE. ZERO BLOAT.</h2>
-    <p>No subscriptions, no telemetry — just a cleaner, faster PC for gaming and rendering.</p>
+    <p>No subscriptions, no telemetry, just a cleaner, faster PC for gaming and rendering.</p>
     <a class="pill solid" href="https://github.com/SPooT-q8/CleanSpot/releases/latest">↓ INITIALIZE CLEANSPOT</a>
   </div>
 </div>
@@ -466,11 +466,11 @@
     <h3>Microsoft Security Response Logs</h3>
     <button id="proofClose" aria-label="Close">✕</button>
   </div>
-  <img src="https://github.com/SPooT-q8/CleanSpot/raw/main/assets/cleanspot_submission_redacted.png" alt="Microsoft confirming CleanSpot v2.7.1 was incorrectly detected and cleared — no malware" style="width: 100%; display: block;">
+  <img src="https://github.com/SPooT-q8/CleanSpot/raw/main/assets/cleanspot_submission_redacted.png" alt="Microsoft confirming CleanSpot v2.7.1 was incorrectly detected and cleared, no malware" style="width: 100%; display: block;">
   <p class="proof-note">
     Submitted to Microsoft Security Intelligence for review. The submission ID and
     email address are redacted. CleanSpot is not code-signed yet, so Windows
-    SmartScreen may still warn on first launch — click <b>More info</b> → <b>Run anyway</b>.
+    SmartScreen may still warn on first launch: click <b>More info</b> → <b>Run anyway</b>.
   </p>
 </dialog>
 

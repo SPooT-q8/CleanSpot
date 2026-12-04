@@ -10,9 +10,9 @@
 
 <br><br>
 
-<a href="assets/ms-verdict-scan-v2.5.png"><img src="assets/badge-ms.svg" height="44" alt="Cleared by Microsoft"/></a>
+<a href="assets/cleanspot_submission_redacted.png"><img src="assets/badge-ms.svg" height="44" alt="Cleared by Microsoft"/></a>
 <br><br>
-<a href="assets/ms-verdict-scan-v2.5.png"><img src="assets/ms-verdict-scan-v2.5.png" width="360" alt="Microsoft security response — click to enlarge"/></a>
+<a href="assets/cleanspot_submission_redacted.png"><img src="assets/cleanspot_submission_redacted.png" width="360" alt="Microsoft security response — click to enlarge"/></a>
 
 </div>
 

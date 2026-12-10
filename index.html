@@ -285,14 +285,14 @@
   .proof-note { padding: 20px; color: var(--dim); font-size: 0.9rem; }
   .proof-note b { color: var(--ink); }
 
-  /* live demo (animated tour of every tab) */
-  .demo { max-width: 780px; margin: 60px auto 0; padding: 0 24px; position: relative; z-index: 5; text-align: center; }
-  .demo-frame { filter: drop-shadow(0 0 22px rgba(0, 240, 255, 0.16)) drop-shadow(0 30px 40px rgba(0, 0, 0, 0.6)); }
-  .demo-frame picture {
-    display: block; border: 1px solid var(--cy); background: var(--panel); overflow: hidden;
-    clip-path: var(--cut4);
+  /* فيديو الإعلان: يشتغل لحاله بدون صوت ويعيد نفسه، بإطار نيون بزوايا مقصوصة */
+  .trailer { max-width: 960px; margin: 40px auto 0; padding: 0 24px; position: relative; z-index: 5; }
+  .trailer-frame { filter: drop-shadow(0 0 22px rgba(0, 240, 255, 0.16)) drop-shadow(0 30px 40px rgba(0, 0, 0, 0.6)); }
+  .trailer-box {
+    border: 1px solid var(--cy); background: var(--panel); overflow: hidden;
+    clip-path: var(--cut4); aspect-ratio: 16 / 9;
   }
-  .demo-frame img { display: block; width: 100%; height: auto; }
+  .trailer-box video { display: block; width: 100%; height: 100%; object-fit: cover; }
 
   /* cta band */
   .band { margin: 100px auto 0; max-width: 1100px; padding: 0 24px; position: relative; z-index: 5; }
@@ -363,13 +363,12 @@
   </div>
 </header>
 
-<section class="demo" id="demo">
-  <div class="demo-frame">
-    <picture>
-      <source srcset="assets/cleanspot-tour.webp" type="image/webp">
-      <img src="assets/cleanspot-tour.gif" width="1080" height="1080" decoding="async"
-           alt="Animated tour of CleanSpot: Dashboard, Uninstaller, System Repair, Startup, Disk Analyzer and PC Specs">
-    </picture>
+<section class="trailer" id="trailer">
+  <div class="trailer-frame">
+    <div class="trailer-box">
+      <video id="trailerVideo" src="assets/cleanspot-trailer.mp4" width="1920" height="1080"
+             autoplay muted loop playsinline preload="auto" aria-label="CleanSpot trailer"></video>
+    </div>
   </div>
 </section>
 
@@ -475,6 +474,14 @@
 </dialog>
 
 <script>
+// لو المستخدم مفعّل "تقليل الحركة" بالويندوز أو الجوال، الفيديو ما يشتغل لحاله ويطلع له زر تشغيل
+(function () {
+  var tv = document.getElementById('trailerVideo');
+  if (tv && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    tv.removeAttribute('autoplay'); tv.pause(); tv.controls = true;
+  }
+})();
+
 (function () {
   var dlg = document.getElementById('proof');
   document.getElementById('proofBtn').addEventListener('click', function () {

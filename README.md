@@ -79,7 +79,7 @@ Built for gamers and power users, in **Arabic and English** — and sharp on any
 
 <img src="assets/h-deploy.svg" width="100%" alt="04 — DEPLOYMENT"/>
 
-1. Download **`CleanSpot_Setup_v2.5.exe`** from the [Releases page](../../releases/latest).
+1. Download **`CleanSpot_Setup_v2.8.exe`** from the [Releases page](../../releases/latest).
 2. Run the installer and follow the steps.
 3. Launch CleanSpot from the desktop shortcut or the Start Menu.
 

@@ -321,6 +321,26 @@
   @media (prefers-reduced-motion: reduce) { .shot img, .fcard, .pill, .donate { transition: none; } .fcard:hover, .donate:hover { transform: none; } }
   @media(max-width: 900px) { .feat-grid { grid-template-columns: 1fr 1fr; } }
   @media(max-width: 600px) { .nlinks a.dim { display: none; } .feat-grid { grid-template-columns: 1fr; } }
+  /* نور يدور حول إطار الفيديو */
+  @property --a { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+  .trailer-box {
+    border: 0; padding: 3px;
+    background: conic-gradient(from var(--a), #00e58a, transparent 25%, transparent 50%, #00f0ff, transparent 75%, #00e58a);
+    animation: spin 4s linear infinite;
+  }
+  .trailer-box video { clip-path: var(--cut4); }
+  @keyframes spin { to { --a: 360deg; } }
+
+  /* زوايا تنبض حول الصور */
+  .shotbox { position: relative; padding: 8px; }
+  .shotbox .shot { clip-path: none; }
+  .shotbox > i { position: absolute; width: 26px; height: 26px; border: 3px solid var(--cy); animation: pulse 1.8s ease-in-out infinite; pointer-events: none; z-index: 4; }
+  .shotbox > i:nth-of-type(1) { top: 0; left: 0; border-right: 0; border-bottom: 0; }
+  .shotbox > i:nth-of-type(2) { top: 0; right: 0; border-left: 0; border-bottom: 0; }
+  .shotbox > i:nth-of-type(3) { bottom: 0; left: 0; border-right: 0; border-top: 0; }
+  .shotbox > i:nth-of-type(4) { bottom: 0; right: 0; border-left: 0; border-top: 0; }
+  @keyframes pulse { 50% { transform: scale(1.25); border-color: var(--accent); } }
+  @media (prefers-reduced-motion: reduce) { .trailer-box, .shotbox > i { animation: none; } }
 </style>
 </head>
 <body>
@@ -382,6 +402,7 @@
 </div>
 
 <div class="shotwrap">
+  <div class="shotbox"><i></i><i></i><i></i><i></i>
   <div class="shot" id="gallery">
     <img class="on" src="assets/cleanspot-dashboard.png" alt="Dashboard: cleaning targets and live hardware">
     <img src="assets/cleanspot-uninstaller.png" alt="Uninstaller: full removal including leftovers">
@@ -391,6 +412,7 @@
     <img src="assets/cleanspot-pc-specs.png" alt="PC Specs: full hardware report and Restart to BIOS">
     <button class="arrow prev" id="prev" aria-label="Previous screenshot">‹</button>
     <button class="arrow next" id="next" aria-label="Next screenshot">›</button>
+  </div>
   </div>
 </div>
 
